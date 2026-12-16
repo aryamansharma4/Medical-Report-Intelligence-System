@@ -1,0 +1,32 @@
+# Phase 1: Core FastAPI Backend & Testing
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-dotenv==1.0.1
+pydantic-settings==2.7.1
+pytest==8.3.4
+httpx==0.28.1
+
+# Phase 2: Database (SQLAlchemy + PostgreSQL/SQLite support) & ChromaDB Vector Store
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+chromadb==0.6.3
+
+# Phase 3: Document Ingestion (PDF, OCR, CSV/Excel, File Uploads)
+pymupdf==1.25.3
+pytesseract==0.3.13
+pillow==11.1.0
+pandas==2.2.3
+openpyxl==3.1.5
+python-multipart==0.0.20
+
+# Phase 4: Exploratory Data Analysis
+matplotlib==3.10.0
+
+# Phase 5 & 6: RAG, Embeddings & Gemini + LangChain
+langchain-core==1.9.5
+langchain-google-genai==4.6.0
+langchain-text-splitters==0.3.6
+
+# Phase 7: Machine Learning
+scikit-learn==1.6.1
+joblib==1.4.2
